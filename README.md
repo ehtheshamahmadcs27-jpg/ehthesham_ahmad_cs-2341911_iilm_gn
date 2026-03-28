@@ -1,2 +1,10 @@
-# ehthesham_ahmad_cs-2341911_iilm_gn
-semester 6 blockchain -EHR system
+# Electronic Health Record (EHR) using Blockchain
+This is my Semester 6 project at IILM University.
+
+## Features:
+- Secure Patient Data Storage
+- Blockchain Interoperability
+- Data Privacy
+
+## Tech Stack:
+- Solidity, Python, Blockchain
